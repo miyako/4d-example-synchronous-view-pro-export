@@ -11,3 +11,6 @@
   
 ## points of interest
 
+* deactivate `On Unload` form event
+* filter `enter` and `escape` keystrokes (assuming no custom shortcuts in *settings.4dsettings*)
+* prevent double execution of export by simple boolean flag
