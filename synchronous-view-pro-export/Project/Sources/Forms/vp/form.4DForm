@@ -13,7 +13,6 @@
 	"bottomMargin": 20,
 	"events": [
 		"onLoad",
-		"onClick",
 		"onCloseBox",
 		"onUnload"
 	],
@@ -21,51 +20,14 @@
 	"destination": "detailScreen",
 	"pages": [
 		{
-			"objects": {
-				"cancel": {
-					"type": "button",
-					"text": "cancel",
-					"top": 20,
-					"left": 20,
-					"width": 40,
-					"height": 40,
-					"events": [
-						"onClick"
-					],
-					"imageHugsTitle": false,
-					"display": false,
-					"shortcutAccel": false,
-					"shortcutControl": false,
-					"shortcutShift": false,
-					"shortcutAlt": false,
-					"shortcutKey": "[Esc]"
-				},
-				"accept": {
-					"type": "button",
-					"text": "accept",
-					"top": 20,
-					"left": 80,
-					"width": 40,
-					"height": 40,
-					"events": [
-						"onClick"
-					],
-					"imageHugsTitle": false,
-					"display": false,
-					"shortcutAccel": false,
-					"shortcutControl": false,
-					"shortcutShift": false,
-					"shortcutAlt": false,
-					"shortcutKey": "[Enter]"
-				}
-			}
+			"objects": {}
 		},
 		{
 			"objects": {
 				"vp": {
 					"type": "view",
 					"left": 20,
-					"top": 20,
+					"top": 60,
 					"width": 800,
 					"height": 600,
 					"userInterface": "ribbon",
@@ -77,11 +39,25 @@
 						"onVPRangeChanged"
 					],
 					"method": "ObjectMethods/vp.4dm"
+				},
+				"save": {
+					"type": "button",
+					"text": "save",
+					"top": 20,
+					"left": 20,
+					"width": 83,
+					"height": 20,
+					"events": [
+						"onClick"
+					],
+					"imageHugsTitle": false,
+					"focusable": false,
+					"method": "ObjectMethods/save.4dm"
 				}
 			}
 		}
 	],
-	"geometryStamp": 42,
+	"geometryStamp": 54,
 	"editor": {
 		"activeView": "View 1",
 		"defaultView": "View 1",

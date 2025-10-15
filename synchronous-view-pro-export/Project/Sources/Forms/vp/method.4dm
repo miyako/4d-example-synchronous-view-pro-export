@@ -6,10 +6,6 @@ Case of
 		
 		Form:C1466.onLoad($event)
 		
-	: ($event.code=On Clicked:K2:4)
-		
-		Form:C1466.onClicked($event)
-		
 	: ($event.code=On Close Box:K2:21)
 		
 		Form:C1466.onCloseBox($event)
